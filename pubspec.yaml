@@ -1,0 +1,75 @@
+name: petsy
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.5
+  firebase_core: ^4.2.0
+  firebase_auth: ^6.1.1
+  sqflite: ^2.2.8
+  path: ^1.8.3
+  sizer: ^3.1.3
+  intl: ^0.20.0
+  flutter_local_notifications: ^19.5.0
+  image_picker: ^1.2.0
+  table_calendar: ^3.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/splash_logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/splash_logo.png
+    - assets/images/signIn_logo.png
+    - assets/images/signUp_logo.png
+    - assets/images/profilePic_logo.png
+    - assets/images/signInUp_logo.png
+    - assets/images/google_logo.png
+    - assets/images/facebook_logo.png
+    - assets/images/apple_logo.png
+    - assets/images/homeNav.png
+    - assets/images/homeNavDark.png
+    - assets/images/scannerNav.png
+    - assets/images/scannerNavDark.png
+    - assets/images/forumNav.png
+    - assets/images/forumNavDark.png
+    - assets/images/careNav.png
+    - assets/images/careNavDark.png
+    - assets/images/searchNav.png
+    - assets/images/vets.png
+    - assets/images/careTaker.png
+    - assets/images/restaurants.png
+    - assets/images/hotels.png
+    - assets/images/shelters.png
+    - assets/images/parks.png
+    - assets/images/petshops.png
+    - assets/images/bussRegi.png
+    - assets/images/topics.png
+    - assets/images/petNews.png
+    - assets/images/yourTopics.png
+    - assets/images/addTopic.png
+    - assets/images/catImage.png
+    - assets/images/scanner.png
+    - assets/images/careTakerApt.png
+    - assets/images/veternaryApt.png
+    - assets/images/restaurantsApt.png
+    - assets/images/hotelsApt.png
+    - assets/images/backArrow.png
+
+
